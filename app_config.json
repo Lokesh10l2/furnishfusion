@@ -1,0 +1,7 @@
+{
+  "app_name": "FurnishFusion",
+  "currency": "INR",
+  "currency_symbol": "\u20b9",
+  "default_region": "ap-south-1",
+  "aws_optional": true
+}

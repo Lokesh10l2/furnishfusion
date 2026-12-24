@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sofa-001",
+    "name": "Aurelia 3-Seater Sofa",
+    "category": "Living Room",
+    "price": 28999,
+    "description": "A deep-seat sofa with soft textured upholstery and a timeless silhouette.",
+    "emoji": "🛋️",
+    "tag": "Bestseller"
+  },
+  {
+    "id": "table-002",
+    "name": "Oakline Dining Table",
+    "category": "Dining",
+    "price": 21999,
+    "description": "A warm oak-finish dining table designed for everyday family moments.",
+    "emoji": "🪑",
+    "tag": "Popular"
+  },
+  {
+    "id": "bed-003",
+    "name": "CloudRest Queen Bed",
+    "category": "Bedroom",
+    "price": 34999,
+    "description": "A sturdy, minimalist queen bed frame with a calm natural finish.",
+    "emoji": "🛏️",
+    "tag": "New"
+  },
+  {
+    "id": "desk-004",
+    "name": "Forma Study Desk",
+    "category": "Workspace",
+    "price": 8999,
+    "description": "A compact work desk with generous space for focused work and study.",
+    "emoji": "🖥️",
+    "tag": "Value"
+  },
+  {
+    "id": "chair-005",
+    "name": "Milo Accent Chair",
+    "category": "Living Room",
+    "price": 7499,
+    "description": "A sculptural accent chair that brings character to any corner.",
+    "emoji": "💺",
+    "tag": "Trending"
+  },
+  {
+    "id": "shelf-006",
+    "name": "Gridwood Bookshelf",
+    "category": "Storage",
+    "price": 10999,
+    "description": "Open shelving for books, keepsakes and everyday essentials.",
+    "emoji": "📚",
+    "tag": "Essential"
+  },
+  {
+    "id": "lamp-007",
+    "name": "Luma Floor Lamp",
+    "category": "Lighting",
+    "price": 4299,
+    "description": "A soft ambient floor lamp for a relaxed evening atmosphere.",
+    "emoji": "💡",
+    "tag": "New"
+  },
+  {
+    "id": "cabinet-008",
+    "name": "Haven Sideboard",
+    "category": "Storage",
+    "price": 15999,
+    "description": "A practical sideboard with a clean profile and generous storage.",
+    "emoji": "🗄️",
+    "tag": "Popular"
+  }
+]
